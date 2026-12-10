@@ -259,6 +259,8 @@ Contributions are welcome! For major changes, please open an issue first.
 - 📧 **Email:** dev@nks-hub.cz
 - 🐛 **Bug reports:** [GitHub Issues](https://github.com/nks-hub/remote-cmd/issues)
 
+[![GitHub stars](https://img.shields.io/github/stars/nks-hub/remote-cmd?style=social)](https://github.com/nks-hub/remote-cmd/stargazers)
+
 ## License
 
 MIT License — see [LICENSE](LICENSE) for details.
